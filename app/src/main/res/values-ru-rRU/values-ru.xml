@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Арт-пространство</string>
+
+    <!-- Названия картин -->
+    <string name="title_mona_lisa">Мона Лиза</string>
+    <string name="title_starry_night">Звездная ночь</string>
+    <string name="title_the_scream">Крик</string>
+    <string name="title_morning_in_pine_forest">Утро в сосновом лесу</string>
+    <string name="title_the_ninth_wave">Девятый вал</string>
+
+    <!-- Имена художников -->
+    <string name="artist_leonardo">Леонардо да Винчи</string>
+    <string name="artist_van_gogh">Винсент Ван Гог</string>
+    <string name="artist_munch">Эдвард Мунк</string>
+    <string name="artist_shishkin">Иван Шишкин</string>
+    <string name="artist_aivazovsky">Иван Айвазовский</string>
+
+    <!-- Годы -->
+    <string name="year_1503">1503</string>
+    <string name="year_1889">1889</string>
+    <string name="year_1893">1893</string>
+    <string name="year_1889_2">1889</string>
+    <string name="year_1850">1850</string>
+
+    <!-- Кнопки и описания -->
+    <string name="previous">Предыдущий</string>
+    <string name="next">Следующий</string>
+    <string name="previous_description">Перейти к предыдущему произведению</string>
+    <string name="next_description">Перейти к следующему произведению</string>
+</resources>

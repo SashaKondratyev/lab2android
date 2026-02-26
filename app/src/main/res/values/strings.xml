@@ -1,3 +1,30 @@
 <resources>
-    <string name="app_name">lab2android</string>
+    <string name="app_name">Art Space</string>
+
+    <!-- Названия картин -->
+    <string name="title_mona_lisa">Mona Lisa</string>
+    <string name="title_starry_night">Starry Night</string>
+    <string name="title_the_scream">The Scream</string>
+    <string name="title_morning_in_pine_forest">Morning in a Pine Forest</string>
+    <string name="title_the_ninth_wave">The Ninth Wave</string>
+
+    <!-- Имена художников -->
+    <string name="artist_leonardo">Leonardo da Vinci</string>
+    <string name="artist_van_gogh">Vincent van Gogh</string>
+    <string name="artist_munch">Edvard Munch</string>
+    <string name="artist_shishkin">Ivan Shishkin</string>
+    <string name="artist_aivazovsky">Ivan Aivazovsky</string>
+
+    <!-- Годы -->
+    <string name="year_1503">1503</string>
+    <string name="year_1889">1889</string>
+    <string name="year_1893">1893</string>
+    <string name="year_1889_2">1889</string>
+    <string name="year_1850">1850</string>
+
+    <!-- Кнопки и описания -->
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="previous_description">Go to previous artwork</string>
+    <string name="next_description">Go to next artwork</string>
 </resources>
